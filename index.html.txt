@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>aypo-hud</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="hud" class="hud hidden">
+    <div id="meta" class="meta-badge">
+      <span id="player-id">ID: 0</span>
+      <span class="dot">•</span>
+      <span id="game-time">00:00</span>
+    </div>
+
+    <div class="row">
+      <div class="card">
+        <div class="top">
+          <span class="label"><i class="dot-ic hp"></i>Health</span>
+          <span id="val-health">100%</span>
+        </div>
+        <div class="track"><div id="bar-health" class="fill hp"></div></div>
+      </div>
+
+      <div class="card">
+        <div class="top">
+          <span class="label"><i class="dot-ic ar"></i>Armor</span>
+          <span id="val-armor">0%</span>
+        </div>
+        <div class="track"><div id="bar-armor" class="fill ar"></div></div>
+      </div>
+
+      <div class="card">
+        <div class="top">
+          <span class="label"><i class="dot-ic st"></i>Stamina</span>
+          <span id="val-stamina">100%</span>
+        </div>
+        <div class="track"><div id="bar-stamina" class="fill st"></div></div>
+      </div>
+
+      <div class="card needs">
+        <div class="need-row">
+          <span class="dot-ic hu"></span>
+          <div class="track"><div id="bar-hunger" class="fill hu"></div></div>
+        </div>
+        <div class="need-row">
+          <span class="dot-ic th"></span>
+          <div class="track"><div id="bar-thirst" class="fill th"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
