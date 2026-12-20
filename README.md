@@ -34,3 +34,5 @@ Toggle HUD visibility (e.g. during cinematics or inventory):
 
 ```lua
 exports['aypo-hud']:SetVisible(false)
+
+## Contact me on Discord, for a custom script
